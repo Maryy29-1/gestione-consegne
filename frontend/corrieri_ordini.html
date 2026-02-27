@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ordini Corriere</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">📦 Ordini Corriere</h1>
+    <ul class="flex space-x-4 text-lg font-medium">
+      <li><a href="index.html" class="text-cyan-600">Home</a></li>
+      <li><a href="ordini.html" class="hover:text-blue-500">Ordini</a></li>
+      <li><a href="corrieri.html" class="hover:text-green-500">Corrieri</a></li>
+      <li><a href="mezzi.html" class="hover:text-yellow-500">Mezzi</a></li>
+      <li><a href="corrieri_ordini.html" class="hover:text-purple-500">Ordini Corriere</a></li>
+      <li><a href="consegna.html" class="hover:text-pink-500">Consegna</a></li>
+    </ul>
+  </nav>
+
+
+  <div class="max-w-4xl mx-auto px-6 py-8">
+    <!-- Inserimento codice -->
+    <div class="mb-6">
+      <label for="codiceCorriere" class="block mb-2 font-semibold">Codice Corriere</label>
+      <div class="flex gap-4">
+        <input type="text" id="codiceCorriere" class="p-2 border rounded w-full"
+          placeholder="Inserisci codice corriere">
+        <button onclick="caricaOrdiniCorriere()"
+          class="bg-purple-500 text-white px-4 py-2 rounded hover:bg-purple-600">Cerca Ordini</button>
+      </div>
+    </div>
+
+    <!-- Tabella ordini -->
+    <div class="bg-white p-6 rounded-xl shadow-md">
+      <h2 class="text-xl font-semibold mb-4">Ordini Assegnati</h2>
+      <table class="w-full table-auto">
+        <thead class="bg-gray-200">
+          <tr>
+            <th class="px-4 py-2">ID</th>
+            <th class="px-4 py-2">Codice Spedizione</th>
+            <th class="px-4 py-2">Stato</th>
+            <th class="px-4 py-2">Azioni</th>
+          </tr>
+        </thead>
+        <tbody id="tabellaOrdiniCorriere" class="text-center">
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

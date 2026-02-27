@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestione Mezzi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">🚛 Mezzi</h1>
+    <ul class="flex space-x-4 text-lg font-medium">
+      <li><a href="index.html" class="text-cyan-600">Home</a></li>
+      <li><a href="ordini.html" class="hover:text-blue-500">Ordini</a></li>
+      <li><a href="corrieri.html" class="hover:text-green-500">Corrieri</a></li>
+      <li><a href="mezzi.html" class="hover:text-yellow-500">Mezzi</a></li>
+      <li><a href="corrieri_ordini.html" class="hover:text-purple-500">Ordini Corriere</a></li>
+      <li><a href="consegna.html" class="hover:text-pink-500">Consegna</a></li>
+    </ul>
+  </nav>
+
+
+  <div class="max-w-6xl mx-auto px-6 py-8">
+
+    <!-- Form nuovo mezzo -->
+    <div class="bg-white p-6 rounded-xl shadow-md mb-8">
+      <h2 class="text-xl font-semibold mb-4">Aggiungi Mezzo</h2>
+      <form id="mezzoForm" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <input type="text" id="targa" placeholder="Targa" class="border p-2 rounded" required>
+        <input type="text" id="codiceMezzo" placeholder="Codice mezzo" class="border p-2 rounded" required>
+        <input type="number" step="0.1" id="capacitaPeso" placeholder="Capacità peso (kg)" class="border p-2 rounded"
+          required>
+        <input type="number" step="0.1" id="capacitaVolume" placeholder="Capacità volume (m³)"
+          class="border p-2 rounded" required>
+        <input type="number" id="corriereId" placeholder="ID corriere" class="border p-2 rounded" required>
+        <button type="submit"
+          class="bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 col-span-1 md:col-span-2">Aggiungi
+          Mezzo</button>
+      </form>
+    </div>
+
+    <!-- Tabella mezzi -->
+    <div class="bg-white p-6 rounded-xl shadow-md">
+      <h2 class="text-xl font-semibold mb-4">Elenco Mezzi</h2>
+      <table class="w-full table-auto">
+        <thead class="bg-gray-200">
+          <tr>
+            <th class="px-4 py-2">ID</th>
+            <th class="px-4 py-2">Targa</th>
+            <th class="px-4 py-2">Codice</th>
+            <th class="px-4 py-2">Capacità (Kg / m³)</th>
+            <th class="px-4 py-2">Corriere ID</th>
+            <th class="px-4 py-2">Azioni</th>
+          </tr>
+        </thead>
+        <tbody id="tabellaMezzi" class="text-center">
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

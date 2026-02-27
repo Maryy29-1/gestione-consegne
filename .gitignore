@@ -1,0 +1,38 @@
+# -----------------
+# Python
+# -----------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment (IMPORTANTISSIMO)
+myvenv/
+venv/
+.env/
+
+# Environment variables
+.env
+.env.*
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database locali (se li userai)
+*.db
+*.sqlite3
+
+# Cache varie
+.pytest_cache/
+.mypy_cache/

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stima Consegna</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">📦 Stima Consegna Ordine</h1>
+    <ul class="flex space-x-4 text-lg font-medium">
+      <li><a href="index.html" class="text-cyan-600">Home</a></li>
+      <li><a href="ordini.html" class="hover:text-blue-500">Ordini</a></li>
+      <li><a href="corrieri.html" class="hover:text-green-500">Corrieri</a></li>
+      <li><a href="mezzi.html" class="hover:text-yellow-500">Mezzi</a></li>
+      <li><a href="corrieri_ordini.html" class="hover:text-purple-500">Ordini Corriere</a></li>
+      <li><a href="consegna.html" class="hover:text-pink-500">Consegna</a></li>
+    </ul>
+  </nav>
+
+  </nav>
+
+  <div class="max-w-3xl mx-auto px-6 py-8">
+    <div class="mb-6">
+      <label for="codiceInput" class="block font-semibold mb-2">Codice Spedizione</label>
+      <div class="flex gap-4">
+        <input type="text" id="codiceInput" class="p-2 border rounded w-full" placeholder="Inserisci codice spedizione">
+        <button onclick="cercaConsegna()"
+          class="bg-pink-500 text-white px-4 py-2 rounded hover:bg-pink-600">Cerca</button>
+      </div>
+    </div>
+
+    <div id="errore" class="bg-red-100 text-red-700 p-4 rounded hidden mb-4"></div>
+
+    <div id="risultato" class="bg-white p-6 rounded-xl shadow-md hidden">
+      <h2 class="text-xl font-semibold mb-4">📍 Dettagli Ordine</h2>
+      <p><strong>Indirizzo Destinazione:</strong> <span id="indirizzo"></span></p>
+      <p><strong>Data Arrivo in Magazzino:</strong> <span id="dataArrivo"></span></p>
+      <p><strong>Priorità:</strong> <span id="priorita"></span></p>
+      <p><strong>Data Stimata Consegna:</strong> <span id="consegnaStimata"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
